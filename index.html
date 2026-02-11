@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>TypeScript Homework</title>
+  </head>
+  <body>
+    <div id="app">
+      <h1>TypeScript Homework</h1>
+      
+      <section class="card">
+        <h2>1. Customer Profile</h2>
+        <div class="content" id="customer-info">
+          </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Shapes & Area</h2>
+        <div class="shapes-container">
+          <div class="shape-control">
+            <h3>Rectangle</h3>
+            <div class="input-group">
+              <input type="number" id="rect-w" placeholder="Width" value="10">
+              <input type="number" id="rect-h" placeholder="Height" value="5">
+              <button id="calc-rect">Calculate</button>
+            </div>
+            <p class="result">Area: <span id="rect-res">0</span></p>
+          </div>
+
+          <div class="shape-control">
+            <h3>Circle</h3>
+            <div class="input-group">
+              <input type="number" id="circle-r" placeholder="Radius" value="5">
+              <button id="calc-circle">Calculate</button>
+            </div>
+            <p class="result">Area: <span id="circle-res">0</span></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>3. Apple Store Inventory</h2>
+        <div class="input-group">
+          <input type="text" id="product-input" placeholder="Enter product name (e.g. iPhone 16)">
+          <button id="add-btn">Add Product</button>
+        </div>
+        <ul id="product-list">
+          </ul>
+      </section>
+
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
